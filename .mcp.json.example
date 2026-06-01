@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kimi": {
+      "command": "python3",
+      "args": ["/path/to/kimi_acp_bridge.py"],
+      "transport": "stdio",
+      "env": {
+        "KIMI_BIN": "/home/yourname/.local/bin/kimi",
+        "KIMI_WORK_DIR": "/path/to/your/project"
+      }
+    }
+  }
+}
